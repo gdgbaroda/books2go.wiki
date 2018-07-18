@@ -19,10 +19,9 @@ Dialogflow requires a Google account for log in. If you already have one, skip t
 To create a Dialogflow agent:
 1. [Log in to Dialogflow](https://console.dialogflow.com/api-client/#/login)
 2. Click **Create agent** in the left menu.
+3. Enter agent's name, default language, default time zone & then click on **Create** button.
 
 ![create-agent](https://dialogflow.com/docs/images/getting-started/first-agent/creating-001.png?dcb_=0.46588382379794324)
-
-3. Enter agent's name, default language, default time zone & then click on **Create** button.
 <br>
 
 ## Dialogflow Console - An Introduction
@@ -32,4 +31,4 @@ On the right is the Dialogflow simulator. This lets you try out your agent by sp
 
 The middle of the page will show the list of intents for the agent. By default, Dialogflow agents start with two intents. Your agent matches the **Default Fallback Intent** when it doesn't understand what your users say. The **Default Welcome Intent** greets your users. These can be altered to customise the experience.
 
-![default-intent](https://dialogflow.com/docs/images/getting-started/first-agent/creating-004.png?dcb_=0.1730893384490464)
+![agent-home](https://github.com/gdgbaroda/books2go/blob/wiki/media/images/step05_agent_home.JPG)
