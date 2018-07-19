@@ -29,6 +29,8 @@ You should now see the Dialogflow console and the menu panel on the left. The se
 
 On the right is the Dialogflow simulator. This lets you try out your agent by speaking or typing messages.
 
-The middle of the page will show the list of intents for the agent. By default, Dialogflow agents start with two intents. Your agent matches the **Default Fallback Intent** when it doesn't understand what your users say. The **Default Welcome Intent** greets your users. These can be altered to customise the experience.
+The middle of the page will show the list of intents for the agent. By default, Dialogflow agents start with two intents:
+* Your agent matches the **Default Fallback Intent** when it doesn't understand what your users say. 
+* The **Default Welcome Intent** greets your users. These can be altered to customise the experience.
 
 ![agent-home](https://github.com/gdgbaroda/books2go/blob/wiki/media/images/step05_agent_home.JPG)
