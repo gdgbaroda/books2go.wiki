@@ -16,7 +16,7 @@ Dialogflow requires a Google account for log in. If you already have one, skip t
 <br>
 
 ## Create your Dialogflow agent
-To create a Dialogflow agent:
+Here we will create an agent completely from scratch, to develop our fully functional chatbot & showcase its development steps. To create a Dialogflow agent:
 1. [Log in to Dialogflow](https://console.dialogflow.com/api-client/#/login)
 2. Click **Create agent** in the left menu.
 3. Enter agent's name, default language, default time zone & then click on **Create** button.
